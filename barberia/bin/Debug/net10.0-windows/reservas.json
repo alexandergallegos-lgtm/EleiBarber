@@ -1,0 +1,32 @@
+[
+  {
+    "Id": 1,
+    "IdCliente": 0,
+    "IdServicio": 2,
+    "IdBarbero": 2,
+    "Fecha": "2026-11-30T00:00:00",
+    "Hora": "11:00",
+    "Estado": "Cancelada",
+    "PrecioServicio": 0.0
+  },
+  {
+    "Id": 2,
+    "IdCliente": 0,
+    "IdServicio": 2,
+    "IdBarbero": 3,
+    "Fecha": "2026-12-04T00:00:00",
+    "Hora": "18:00",
+    "Estado": "Completada",
+    "PrecioServicio": 0.0
+  },
+  {
+    "Id": 3,
+    "IdCliente": 0,
+    "IdServicio": 5,
+    "IdBarbero": 3,
+    "Fecha": "2026-12-04T00:00:00",
+    "Hora": "13:00",
+    "Estado": "Completada",
+    "PrecioServicio": 18000.0
+  }
+]

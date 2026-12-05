@@ -1,0 +1,23 @@
+[
+  {
+    "Id": 0,
+    "Nombre": "Alexander Gallegos",
+    "Correo": "alexander@gmail.com",
+    "Contrasena": "123456",
+    "TipoUsuario": "Cliente"
+  },
+  {
+    "Id": 3,
+    "Nombre": "Administrador",
+    "Correo": "admin@eleibarber.cl",
+    "Contrasena": "Admin123",
+    "TipoUsuario": "Administrador"
+  },
+  {
+    "Id": 0,
+    "Nombre": "pepito gonzalez",
+    "Correo": "pepito@gmail.com",
+    "Contrasena": "123456",
+    "TipoUsuario": "Cliente"
+  }
+]

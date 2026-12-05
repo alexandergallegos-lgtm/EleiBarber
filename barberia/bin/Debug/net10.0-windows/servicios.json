@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Corte clásico",
+    "Precio": 8000.0,
+    "Duracion": 30
+  },
+  {
+    "Id": 2,
+    "Nombre": "Degradado",
+    "Precio": 10000.0,
+    "Duracion": 40
+  },
+  {
+    "Id": 4,
+    "Nombre": "Corte + Barba",
+    "Precio": 14000.0,
+    "Duracion": 60
+  },
+  {
+    "Id": 5,
+    "Nombre": "Corte premium",
+    "Precio": 18000.0,
+    "Duracion": 50
+  }
+]

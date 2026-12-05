@@ -1,0 +1,17 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Carlos",
+    "Especialidad": "Cortes clásicos"
+  },
+  {
+    "Id": 2,
+    "Nombre": "Matías",
+    "Especialidad": "Degradados"
+  },
+  {
+    "Id": 3,
+    "Nombre": "Sebastián",
+    "Especialidad": "Barba y cortes"
+  }
+]
